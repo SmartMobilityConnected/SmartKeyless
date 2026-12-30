@@ -1,16 +1,15 @@
 # SmartKeyless
 
-SmartKeyless fills in saved website logins in Chrome on Windows. When you add a login, you pick the fields and sign-in button on the page. SmartKeyless remembers those choices for the next visit.
+SmartKeyless fills saved website logins in Chrome on Windows. The encrypted login data stays on your PC.
 
-Your logins stay on your PC, encrypted under your Windows account. You can use Windows Hello or your master password to approve sign-ins. You can also move your logins to another PC with an encrypted backup.
+[Download the latest release](https://github.com/SmartMobilityConnected/SmartKeyless/releases/latest)
 
 ## Install on Windows 11 (64-bit)
 
-1. Download [SmartKeyless-2.1.9.zip](https://github.com/SmartMobilityConnected/SmartKeyless/releases/download/v2.1.9/SmartKeyless-2.1.9.zip) and extract it to a folder you want to keep.
-2. Run `SmartKeyless einrichten.cmd` from that folder.
-3. In Chrome, open `chrome://extensions/` and turn on **Developer mode**. Click **Load unpacked** and select the extracted `Erweiterung` folder. Keep it in place after installation.
-4. Open SmartKeyless from Chrome's Extensions menu and set a master password.
+1. Extract the release ZIP to a permanent folder and run **SmartKeyless einrichten.cmd**.
+2. Open `chrome://extensions`, enable **Developer mode**, and use **Load unpacked** to select the extracted **Erweiterung** folder.
+3. Open SmartKeyless and set a master password.
 
-The extension and setup script are in German. To add your first login, open the sign-in page and choose **Neue Anmeldung** in SmartKeyless. Chrome asks for permission to access the site when you save the entry.
+## Update
 
-If SmartKeyless is already installed, you can select the ZIP under **Einstellungen** → **SmartKeyless aktualisieren**. If that option is missing, see the update instructions in `Lies mich.txt` inside the ZIP.
+In SmartKeyless, open **Einstellungen** → **SmartKeyless aktualisieren** and select the signed release ZIP.
