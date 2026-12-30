@@ -12,4 +12,6 @@ SmartKeyless fills saved website logins in Chrome on Windows. The encrypted logi
 
 ## Update
 
-In SmartKeyless, open **Einstellungen** → **SmartKeyless aktualisieren** and select the signed release ZIP.
+To move from a version before 2.1.12, extract the latest ZIP and run **SmartKeyless aktualisieren.cmd** from it. If prompted, select the existing **Erweiterung** folder. Reload SmartKeyless at `chrome://extensions`. This enrolls the new update key and keeps your saved logins.
+
+Starting with 2.1.12, open **Einstellungen** → **SmartKeyless aktualisieren** → **Über GitHub aktualisieren** to install signed GitHub updates.
